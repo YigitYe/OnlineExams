@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "508035981635",
+    "firebase_url": "https://project1-4e87a-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "project1-4e87a",
+    "storage_bucket": "project1-4e87a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508035981635:android:7d19091a96b0c620e0cff6",
+        "android_client_info": {
+          "package_name": "com.example.onlineexams"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATV6itixqdIuvde5INxfqSOh0xIDSu2pY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
